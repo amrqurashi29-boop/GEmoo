@@ -1,0 +1,164 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --bg: #f5f4f0;
+    --surface: #ffffff;
+    --paper: #ffffff;
+    --card: #eeece6;
+    --surface-subtle: #eeece6;
+    --surface-active: rgba(180, 83, 9, 0.09);
+    --ink: #141416;
+    --ink-soft: rgba(20, 20, 22, 0.78);
+    --ink-muted: rgba(20, 20, 22, 0.56);
+    --ink-faint: rgba(20, 20, 22, 0.12);
+    --accent: #b45309;
+    --accent-hover: #92400e;
+    --accent-soft: rgba(180, 83, 9, 0.1);
+    --code-bg: #111113;
+    --code-ink: #88ee88;
+
+    --font-sans: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+    --font-display: 'Syne', 'IBM Plex Sans Arabic', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  html.dark {
+    --bg: #111113;
+    --surface: #18181b;
+    --paper: #18181b;
+    --card: #1e1e21;
+    --surface-subtle: #1e1e21;
+    --surface-active: rgba(217, 119, 6, 0.11);
+    --ink: #f2efeb;
+    --ink-soft: rgba(242, 239, 235, 0.78);
+    --ink-muted: rgba(242, 239, 235, 0.56);
+    --ink-faint: rgba(242, 239, 235, 0.1);
+    --accent: #d97706;
+    --accent-hover: #b45309;
+    --accent-soft: rgba(217, 119, 6, 0.12);
+    --code-bg: #070709;
+    --code-ink: #88ee88;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--bg);
+    color: var(--ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--bg);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-display,
+.font-editorial {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+}
+
+.v2-label {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-muted);
+}
+
+.v2-stage-glow {
+  background: radial-gradient(
+    circle at top right,
+    rgba(217, 119, 6, 0.07),
+    transparent 55%
+  );
+}
+
+.v2-input {
+  width: 100%;
+  background-color: var(--card);
+  border: 1px solid var(--ink-faint);
+  padding: 0.65rem 0.75rem;
+  color: var(--ink);
+  font-size: 0.85rem;
+  border-radius: 2px;
+  transition: border-color 160ms ease, background-color 160ms ease;
+}
+
+.v2-input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.v2-input option {
+  background-color: var(--surface);
+  color: var(--ink);
+}
+
+.editorial-panel {
+  background-color: var(--surface);
+  border: 1px solid var(--ink-faint);
+}
+
+.editorial-input-line {
+  background-color: var(--card);
+  border: 1px solid var(--ink-faint);
+  border-radius: 2px;
+  padding-inline: 0.75rem;
+  color: var(--ink);
+  transition: border-color 160ms ease;
+}
+
+.editorial-input-line:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.editorial-input-line option {
+  background-color: var(--surface);
+  color: var(--ink);
+}
+
+.v2-yaml-block {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  line-height: 1.65;
+  background-color: var(--code-bg);
+  color: var(--code-ink);
+  border: 1px solid var(--ink-faint);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ink-faint);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ink-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

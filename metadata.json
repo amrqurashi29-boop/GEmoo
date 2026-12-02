@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix Remix Remix Remix AQ Unified Engine HG",
+  "description": "لوحة القيادة والهيكلة التشغيلية الموحدة لمنظومة AQ Unified Engine HG (نظام 360) لإدارة العتاد، مصفوفة الحاويات A-101..A-116، السويتشات، والوكلاء.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

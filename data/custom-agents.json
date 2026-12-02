@@ -1,0 +1,76 @@
+[
+  {
+    "id": "tpl-app-architect",
+    "name": "AQ-Builder/WebAppArchitect",
+    "titleAr": "مصمم التطبيقات والمواقع المعمارية (No-Code)",
+    "category": "app_builder",
+    "goalAr": "تحويل الرؤية التصميمية للمهندس عمرو إلى تطبيق ويب أو موقع عملاء متكامل وربطه تلقائياً بـ GitHub و Hostinger و Google Drive بدون كتابة أكواد يدوياً.",
+    "brainTier": "cloud_gemini",
+    "targetNode": "auto_hybrid",
+    "connectors": [
+      "google-search-grounding",
+      "github-official-mcp",
+      "hostinger-web-deploy",
+      "affine-whiteboard"
+    ],
+    "skills": [
+      "skill-ui-architect",
+      "skill-spec-planner",
+      "skill-web-grounding"
+    ],
+    "humanApproval": "always_ask",
+    "autoBootstrap": true,
+    "outputTarget": "Hostinger Staging / GitHub Repo + DataBox/07-results",
+    "createdAt": "2026-11-19T18:00:00Z",
+    "isTemplate": true
+  },
+  {
+    "id": "tpl-auto-linker",
+    "name": "AQ-Auto/PlugAndPlayBootstrap",
+    "titleAr": "قالب التوسع والربط التلقائي بين الأجهزة والخدمات",
+    "category": "automation",
+    "goalAr": "بمجرد تنزيله على جهاز جديد يتصل بشبكة NetBird، يربط أدوات Google و Microsoft وبوابات MCP المحلية أوتوماتيكياً ويعمل بأقل استهلاك ذاكرة.",
+    "brainTier": "micro_local",
+    "targetNode": "server_hg",
+    "connectors": [
+      "ms-entra-netbird",
+      "google-workspace-suite",
+      "n8n-orchestrator-mcp",
+      "docker-governance-mcp",
+      "telegram-human-gate"
+    ],
+    "skills": [
+      "skill-auto-bootstrap",
+      "skill-ram-guard"
+    ],
+    "humanApproval": "always_ask",
+    "autoBootstrap": true,
+    "outputTarget": "NetBird Mesh + n8n Webhook Registry",
+    "createdAt": "2026-11-19T18:00:00Z",
+    "isTemplate": true
+  },
+  {
+    "id": "tpl-rnd-research",
+    "name": "AQ-RnD/SolutionResearcher",
+    "titleAr": "قالب البحث والتطوير واستكشاف الموصلات",
+    "category": "research",
+    "goalAr": "البحث الحي في الويب ومستودعات المعرفة (Qdrant) لاقتراح أفضل الحلول البرمجية وخوادم MCP وتجهيزها للتنفيذ الفوري.",
+    "brainTier": "medium_local",
+    "targetNode": "auto_hybrid",
+    "connectors": [
+      "google-search-grounding",
+      "qdrant-dify-rag",
+      "google-drive-ssot",
+      "sqlite-ro-mcp"
+    ],
+    "skills": [
+      "skill-web-grounding",
+      "skill-drive-logger"
+    ],
+    "humanApproval": "auto_read_only",
+    "autoBootstrap": false,
+    "outputTarget": "AFFiNE Research Board + Qdrant L2",
+    "createdAt": "2026-11-19T18:00:00Z",
+    "isTemplate": true
+  }
+]
